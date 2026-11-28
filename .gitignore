@@ -1,6 +1,7 @@
 /*
 
 !/.gitignore
+!/README.md
 
 !/starship.toml
 !/yazi
