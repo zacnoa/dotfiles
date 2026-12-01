@@ -3,7 +3,9 @@
 /conf.d/env.fish
 /conf.d/local.fish
 /conf.d/private.fish
+/conf.d/sdk.fish
 /completions/copilot.fish
+/completions/sdk.fish
 
 # NVM files installed by Fisher.
 /conf.d/nvm.fish
